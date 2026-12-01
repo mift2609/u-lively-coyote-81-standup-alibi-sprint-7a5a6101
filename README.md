@@ -1,8 +1,8 @@
 # Standup Alibi Sprint
 
-[![Bounty](https://img.shields.io/badge/bounty-Standup%20Alibi%20Sprint-blue)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![Entry](https://img.shields.io/badge/entry-make.fun-green)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![make.fun](https://img.shields.io/badge/made%20with-make.fun-orange)](https://make.fun)
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/mift2609/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/rank.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/mift2609/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/reward.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
 A [make.fun](https://make.fun) bounty entry for the **Standup Alibi Sprint** competition: write the single funniest one-sentence excuse for missing the morning standup.
 
